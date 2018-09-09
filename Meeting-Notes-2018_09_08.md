@@ -1,6 +1,3 @@
-# Meeting Notes - September 8, 2018
-sql-pet project
-
 ## Next Meeting: Saturday Sept 15 10:00-Noon
 
 ## Action Items
