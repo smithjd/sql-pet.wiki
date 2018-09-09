@@ -1,1 +1,5 @@
-Welcome to the sql-pet wiki!
+The `sql-pet` project is a [tutorial](https://smithjd.github.io/sql-pet/) for using a [SQL](https://en.wikipedia.org/wiki/SQL) database from the [R programming language](https://www.r-project.org/).
+
+[[Documentation for learning from the tutorial]]
+
+[[Documentation for developing the tutorial]]
