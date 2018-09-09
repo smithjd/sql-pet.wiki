@@ -1,11 +1,9 @@
-# Documentation for developing the tutorial
-
 ## [[Meeting Notes]]
 
 ## Slack: https://pdxdata.slack.com/
 * Channel: #r-and-databases
 
-## GitHub repository
+## Source code repository
 * https://github.com/smithjd/sql-pet
 
 ## Project kanbans
