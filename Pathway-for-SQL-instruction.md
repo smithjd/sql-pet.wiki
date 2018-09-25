@@ -31,3 +31,7 @@ Here’s a first draft:
   - Beyond dplyr
   - lubridate
   - stringr 
+* Advanced topics
+  - explain plans 
+  - instrumentation: adding timings to your code
+  - DB privileges (important if you want to create staging tables in the DB)
