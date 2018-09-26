@@ -1,5 +1,11 @@
 Here’s a first draft:
+----
+**FILES**: 01-09
+* intro, goals, requirements, etc.
+* Docker, Postgres and R
 * Pose a big question (a goal for the whole investigation)
+----
+**FILES**: 11-19
 * retrieving one table
   - Limit rows: filter / WHERE
   - Limit columns: select / SELECT
@@ -7,6 +13,8 @@ Here’s a first draft:
   - Column name mapping in SQL and R
   - Calculating new variables: mutate and ? 
 * Overview of dplyr -> SQL command mapping
+----
+**FILES**: 21-29
 * Hygiene
   - passwords — how to store them
   - how to avoid abusing shared resources
@@ -16,11 +24,13 @@ Here’s a first draft:
   - Finding traps 
     - name reuse
     - ER diagram 
+----
+**FILES**: 31-39
 * Joins
   - kinds: left, right, anti, etc.
   - order of joins
   - explain (belongs with table indexes or here?)
-* Dividing the work
+* Dividing the work between R and the DBMS
   - What should stay on the server / DBMS side
   - What goes on the R side
   - Criteria:
@@ -31,6 +41,8 @@ Here’s a first draft:
   - Beyond dplyr
   - lubridate
   - stringr 
+----
+**FILES**: 41-49
 * Advanced topics
   - explain plans 
   - instrumentation: adding timings to your code
