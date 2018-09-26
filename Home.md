@@ -3,4 +3,4 @@ The [sql-pet](https://github.com/smithjd/sql-pet/) project is a [tutorial](https
 * [[Learning from the tutorial|Documentation for learning from the tutorial]]
 * [[Developing the tutorial|Documentation for developing the tutorial]]
 * [[Meeting Notes]]
-* [[Pathway for SQL instruction]] - a topic list 
+* [[Book outline: R, Docker, Postgres for SQL instruction]] - a topic list 
