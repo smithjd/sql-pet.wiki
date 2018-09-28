@@ -3,10 +3,12 @@ Here’s a first draft:
 **FILES**: 01-09
 * intro, goals, requirements, etc.
 * Docker, Postgres and R
+* Documenting our OS/Docker applications (who talks to who?)
+  - Intro digram
 * Pose a big question (a goal for the whole investigation)
 ----
 **FILES**: 11-19
-* retrieving one table
+* simple retrieval (one table)
   - Limit rows: filter / WHERE
   - Limit columns: select / SELECT
   - Mapping data types from SQL to R
@@ -15,15 +17,17 @@ Here’s a first draft:
 * Overview of dplyr -> SQL command mapping
 ----
 **FILES**: 21-29
-* Hygiene
-  - passwords — how to store them
-  - how to avoid abusing shared resources
-  - table indexes
 * Data catalog
   - What’s in a database
+    - Expanded diagram
+    - How to query the metadata
   - Finding traps 
     - name reuse
     - ER diagram 
+* Pause for hygiene issues
+  - passwords — how to store them (not in plain text)
+  - how to avoid abusing shared resources
+  - table indexes
 ----
 **FILES**: 31-39
 * Joins
@@ -42,7 +46,12 @@ Here’s a first draft:
   - lubridate
   - stringr 
 ----
-**FILES**: 41-49
+**FILES**: 51-59
+A worked example
+* Loading a new public dataset
+* Dealing with real issues
+----
+**FILES**: 71-79
 * Advanced topics
   - explain plans 
   - instrumentation: adding timings to your code
