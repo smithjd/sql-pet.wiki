@@ -53,6 +53,9 @@ A worked example
 ----
 **FILES**: 71-79
 * Advanced topics
-  - explain plans 
+  - explain queries 
   - instrumentation: adding timings to your code
   - DB privileges (important if you want to create staging tables in the DB)
+* Writing to a database
+  - scope
+  - ?
