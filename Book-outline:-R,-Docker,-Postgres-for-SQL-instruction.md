@@ -41,6 +41,7 @@ Here’s a first draft:
     - Legibility
     - code for humans versus code for computers
     - one-time use for exploration versus repeated / scheduled use
+* Taking advantage of [PostgreSQL functions](https://www.postgresql.org/docs/9.3/static/functions.html)
 * Taking advantage of the R function library
   - Beyond dplyr
   - lubridate
