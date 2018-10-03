@@ -1,0 +1,23 @@
+## List all packages used in the book
+
+The first chapter should have the list of all packages ever referenced in the book
+
+## library statements should be at the top of each package
+
+Move `library(package)` to the top of every .Rmd file
+
+## Fully qualified functions
+
+using the package name as a prefix, which makes it very clear where the function is defined. For example, rather than:
+
+    `columns_info_schema_table <- tbl(con, in_schema("information_schema", "columns"))`
+
+use:
+
+    `columns_info_schema_table <- dplyr::tbl(con, dbplyr::in_schema("information_schema", "columns"))`
+ 
+at least for the first couple times that a function appears in the tutorial.
+
+## Always reference `postgreSQL`
+
+We say `postgres` in conversational settings, but in the book, use the correct name.
