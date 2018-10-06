@@ -21,3 +21,7 @@ at least for the first couple times that a function appears in the tutorial.
 ## Always reference `postgreSQL`
 
 We say `postgres` in conversational settings, but in the book, use the correct name.
+
+## Use textboxes, sidebars and footnotes
+
+Help the readers understand new terms, link to definitions, etc.
