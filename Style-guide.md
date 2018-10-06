@@ -29,3 +29,7 @@ Help the readers understand new terms, link to definitions, etc.
 ## Making chapters free-standing
 
 Dependencies and initialization need to be very clear.
+
+## Watch for long series of pipes
+
+Consider memory issues implied by many pipes
