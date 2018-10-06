@@ -9,6 +9,7 @@ Here’s a first draft:
 * Pose a big question (a goal for the whole investigation)
 ----
 **FILES**: 11-19
+* tidy data is 3rd normal form: basic SQL & data frames
 * simple retrieval (one table)
   - Limit rows: filter / WHERE
   - Limit columns: select / SELECT
