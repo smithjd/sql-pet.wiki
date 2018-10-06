@@ -25,6 +25,7 @@ Here’s a first draft:
   - Finding traps 
     - name reuse
     - ER diagram 
+    - Watch for dates
 * Pause for hygiene issues
   - passwords — how to store them (not in plain text)
   - how to avoid abusing shared resources
