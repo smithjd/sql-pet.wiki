@@ -33,3 +33,7 @@ Dependencies and initialization need to be very clear.
 ## Watch for long series of pipes
 
 Consider memory issues implied by many pipes
+
+## Code readability
+
+Watch for line length and indentation
