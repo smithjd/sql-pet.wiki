@@ -3,3 +3,4 @@
 * [[Developing the tutorial|Documentation for developing the tutorial]]
 * [[Meeting Notes]]
 * [[Book outline: R, Docker, Postgres for SQL instruction]] 
+* [[Style guide]]
