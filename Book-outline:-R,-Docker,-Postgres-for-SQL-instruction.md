@@ -4,7 +4,7 @@ Here’s a first draft:
 * intro, goals, requirements, etc.
 * Docker, Postgres and R
 * Documenting our OS/Docker applications (who talks to who?)
-  - Intro digram
+  - Intro diagram
 * Pose a big question (a goal for the whole investigation)
 ----
 **FILES**: 11-19
