@@ -25,3 +25,7 @@ We say `postgres` in conversational settings, but in the book, use the correct n
 ## Use textboxes, sidebars and footnotes
 
 Help the readers understand new terms, link to definitions, etc.
+
+## Making chapters free-standing
+
+Dependencies and initialization need to be very clear.
