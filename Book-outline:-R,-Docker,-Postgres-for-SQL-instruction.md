@@ -60,4 +60,5 @@ A worked example
   - DB privileges (important if you want to create staging tables in the DB)
 * Writing to a database
   - scope
+  - Staging intermediate datasets
   - ?
