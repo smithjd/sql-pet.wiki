@@ -2,7 +2,7 @@
 
 The first chapter should have the list of all packages ever referenced in the book
 
-## library statements should be at the top of each package
+## library statements should be at the top of each chapter (file)
 
 Move `library(package)` to the top of every .Rmd file
 
