@@ -37,3 +37,7 @@ Consider memory issues implied by many pipes
 ## Code readability
 
 Watch for line length and indentation
+
+## Stick to `dvdrental` and `ANSI standard` tables
+
+Avoid using postgreSQL-specific tables so that any code / learning in the tutorial is transferable to other databases.
