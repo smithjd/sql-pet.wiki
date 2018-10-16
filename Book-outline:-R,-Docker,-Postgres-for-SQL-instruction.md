@@ -3,6 +3,7 @@ Here’s a first draft:
 **FILES**: 01-09
 * intro, goals, requirements, etc.
 * How to use this book
+* Docker in a Windows environment
 * Docker, Postgres and R
 * Documenting our OS/Docker applications (who talks to who?)
   - Intro diagram
