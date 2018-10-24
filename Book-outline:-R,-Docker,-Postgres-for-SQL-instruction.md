@@ -16,7 +16,17 @@ Here’s a first draft:
   - Column name mapping in SQL and R
   - Calculating new variables: mutate and ? 
 * Joins and complex queries (13) -- 13-sql_joins-and-complex-queries.Rmd
+  - kinds: left, right, anti, etc.
+  - order of joins
+  - explain (belongs with table indexes or here?)
 * SQL Quick start - simple retrieval (15) -- 15-sql_quick_start_simple_retrieval.Rmd
+* Dividing the work between R and the DBMS
+  - What should stay on the server / DBMS side
+  - What goes on the R side
+  - Criteria:
+    - Legibility
+    - code for humans versus code for computers
+    - one-time use for exploration versus repeated / scheduled use
 * tidy data is 3rd normal form: basic SQL & data frames
 * simple retrieval (one table)
 * Overview of dplyr -> SQL command mapping
@@ -37,17 +47,6 @@ Here’s a first draft:
   - table indexes
 ----
 **FILES**: 31-39
-* Joins
-  - kinds: left, right, anti, etc.
-  - order of joins
-  - explain (belongs with table indexes or here?)
-* Dividing the work between R and the DBMS
-  - What should stay on the server / DBMS side
-  - What goes on the R side
-  - Criteria:
-    - Legibility
-    - code for humans versus code for computers
-    - one-time use for exploration versus repeated / scheduled use
 * Taking advantage of [PostgreSQL functions](https://www.postgresql.org/docs/9.3/static/functions.html)
 * Taking advantage of the R function library
   - Beyond dplyr
