@@ -4,7 +4,7 @@ The first chapter should have the list of all packages ever referenced in the bo
 
 ## library statements should be at the top of each chapter (file)
 
-Move `library(package)` to the top of every .Rmd file
+Move `library(package)` to the top of every .Rmd file.  Only call packages that are actually used in that chapter.
 
 ## Fully qualified functions
 
@@ -24,7 +24,12 @@ We say `postgres` in conversational settings, but in the book, use the correct n
 
 ## Use textboxes, sidebars and footnotes
 
-Help the readers understand new terms, link to definitions, etc.
+Help the readers understand new terms, link to definitions, etc.  Can be highlighted with text color or with an   box HTML like:
+<table border = 2)
+<tr><td>
+Important message or point
+</td></tr>
+</table>
 
 ## Making chapters free-standing
 
