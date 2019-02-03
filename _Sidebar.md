@@ -4,3 +4,4 @@
 * [[Meeting Notes]]
 * [[Book outline: R, Docker, Postgres for SQL instruction]] 
 * [[Style guide]]
+* [[Chapter cross walk: number, file names, title]]
