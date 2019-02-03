@@ -5,3 +5,4 @@ The [sql-pet](https://github.com/smithjd/sql-pet/) project is a [tutorial](https
 * [[Meeting Notes]]
 * [[Book outline: R, Docker, Postgres for SQL instruction]] - a topic list 
 * [[Style guide]] Book conventions and style agreements
+* [[Chapter cross walk: number, file names, title]]
